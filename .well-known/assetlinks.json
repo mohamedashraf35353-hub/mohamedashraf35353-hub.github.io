@@ -1,0 +1,1 @@
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "com.neric.app", "sha256_cert_fingerprints": ["83:61:C1:D5:EA:D6:CF:F3:9E:2E:BE:D4:AA:3C:90:5D:F7:0F:A7:8E:D7:3D:E3:43:75:0A:4E:09:2D:3E:82:80"]}}]
